@@ -74,6 +74,7 @@ Download from [https://code.visualstudio.com/](https://code.visualstudio.com/). 
 ### 2.2 Initialize Front-end
 
 #### 2.2.1 Create React App
+(https://create-react-app.dev/docs/documentation-intro)
 ```bash
 npx create-react-app time-manager-app
 cd time-manager-app
