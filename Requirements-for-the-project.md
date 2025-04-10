@@ -18,7 +18,7 @@ Understand the methods like prompt-engineering and fine-tuning, and decide which
 ### 1.5.1 ECharts
 
 
-**# 2 Detailed Steps**
+# ** 2 Detailed Steps**
 
 
 
