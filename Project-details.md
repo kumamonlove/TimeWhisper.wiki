@@ -18,9 +18,11 @@ Understand the methods like prompt-engineering and fine-tuning, and decide which
 ### 1.5.1 ECharts
 
 
-# ** 2 Detailed Steps**
+# 2 Detailed Steps**
 
-
+2.1 Build Environment
+2.1.1 Install Node.js
+2.1.2 VSCode
 
 `npx create-react-app time-manager-app
 `
