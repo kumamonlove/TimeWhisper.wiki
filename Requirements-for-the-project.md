@@ -1,24 +1,24 @@
-# Overview
+# 1 verview
 
-## Front-end
-### React
+## 1.1 Front-end
+### 1.1.1 React
 
-## Back-end
-### Node.js+Express
+## 1.2 Back-end
+### 1.2.1 Node.js+Express
 
-## Database
-### MySQL
+## 1.3 Database
+### 1.3.1 MySQL
 
-## Chatbot
-### GPT 4o-mini
+## 1.4 Chatbot
+### 1.4.1 GPT 4o-mini
 GPT 4o-mini is expected to use in the project.
 Understand the methods like prompt-engineering and fine-tuning, and decide which methods to use with GPT. (https://platform.openai.com/docs/guides/prompt-engineering)
 
-## Data Visualization
-### ECharts
+## 1.5 Data Visualization
+### 1.5.1 ECharts
 
 
-# Detailed Steps
+# 2 Detailed Steps
 
 
 
